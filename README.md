@@ -10,4 +10,5 @@ Momo from Stay art
 Greninja art
 <img width="1085" height="1452" alt="IMG_1223" src="https://github.com/user-attachments/assets/da344591-fa98-42c5-88fc-32bd8dd1f858" />
 Espeon and Umbreon artttt
-me and my wify broke apart🥹✌️
+me and my wify broke apart
+<img width="1080" height="810" alt="IMG_1930" src="https://github.com/user-attachments/assets/6da16bf1-c6a4-4192-bac2-ab35327d241d" />
